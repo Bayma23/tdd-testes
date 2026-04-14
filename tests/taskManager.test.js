@@ -4,6 +4,7 @@ import {
     createTask,
     addTask,
     toggleTask,
+    removeTask,
     resetId,
   } from '../src/taskManager.js';
 
